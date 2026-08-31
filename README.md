@@ -39,7 +39,7 @@ response:** [i_amthe0newhoasked](https://discord.com/users/678458464552353793)
 **You can also email me here:** [kryrithisak@gmail.com](mailto:kryrithisak@gmail.com)
 
 [![](https://img.shields.io/badge/Discord-7289DA?logo=discord&logoColor=white)](https://discord.com/users/678458464552353793)
-[![](https://img.shields.io/badge/Telegram-2ca5e0?logo=telegram&logoColor=white)](https://t.me/Kattt69)
+[![](https://img.shields.io/badge/Telegram-2ca5e0?logo=telegram&logoColor=white)](https://t.me/skyeoridk)
 [![](https://img.shields.io/badge/Mail-D14836?logo=gmail&logoColor=white)](mailto:mail@kryrithisak@gmail.com)
 
 <br>
